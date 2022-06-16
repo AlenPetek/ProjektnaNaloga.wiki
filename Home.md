@@ -10,21 +10,21 @@ Kot lastnik domačih živali, lahko povem, da so mi že pobegnale s povodca ali 
 ### Rešitev
 Naša aplikacija bi omogočila, da ko nekdo najde žival, na primer ob cesti ali pa v parku, se ta lahko prijavi v najino aplikacijo z opisom živali, lokacijo in informacijami kaj bo naredil z živalijo. S tem bi olajšali delo iskanja živali za lastnika.
 ### Funkcijonalnosti
-Aplikacija omogoča, da se uporabniki prijavi v aplikacijo in vnese v sistem žival, njen opis, kje jo je našel in osebne podatke, da ga lahko lastniki kontaktirajo. Aplikacija na domači strnai prikaže seznam vseh najdenih živali, ter na zemljevidu prikaže, kje so bile najdene.
-Za dodajanje živali mora uporabnik biti prijavljen, za ogled seznama pa ni treba biti prijavljen.
-Aplikacija ima tudi par uporabnikov z administratorskimi pravicami, ti pa lahko brišejo in spreminjajo vse oddaje, ne le svojih.
+Aplikacija omogoča, da se uporabniki prijavi v aplikacijo in vnese v sistem žival, njen opis, kje jo je našel in osebne podatke, da ga lahko lastniki kontaktirajo. Aplikacija na domači strnai prikaže seznam vseh najdenih živali, ter na zemljevidu prikaže, kje so bile najdene.<br/>
+Za dodajanje živali mora uporabnik biti prijavljen, za ogled seznama pa ni treba biti prijavljen.<br/>
+Aplikacija ima tudi par uporabnikov z administratorskimi pravicami, ti pa lahko brišejo in spreminjajo vse oddaje, ne le svojih.<br/>
 
 ## Navodila
-1.1. Če želite pogledati katere živali so bile najdene ali pa iščete določeno žival, imate vse informacije na začetni strani
-1.2. Če pa želite oddati informacije o živali, ki ste jo našli, se pa morate najprej registrirati, če se še niste, nato pa prijaviti.
-2. Spletna stran vas bo nato preusmerila na stran, kjer boste lahko oddali ime/vrsto živali, opis in na zemljevidu označili, kje ste jo našli.
+1.1. Če želite pogledati katere živali so bile najdene ali pa iščete določeno žival, imate vse informacije na začetni strani<br/>
+1.2. Če pa želite oddati informacije o živali, ki ste jo našli, se pa morate najprej registrirati, če se še niste, nato pa prijaviti.<br/>
+2. Spletna stran vas bo nato preusmerila na stran, kjer boste lahko oddali ime/vrsto živali, opis in na zemljevidu označili, kje ste jo našli.<br/>
 
 ## Ključni primeri uporabe
 ### Iščete izgubljenega ljubljenčka
-Izgubil se je pes, je zlati prinašalec, bele dlake in seže vam do kolenov.
+Izgubil se je pes, je zlati prinašalec, bele dlake in seže vam do kolenov.<br/>
 Ta uporabnik bo odprl našo aplikacijo poiskal ključne besede, kot so bela dlaka in pasma, in na zemljevidu se bo pokazal, kje je bil najdena ali pa celo kontakti od tistega, ki ga je našel.
 ### Našli ste izgubljeno žival
-Živite v predmestju Maribora in v hišo vam zatava tuja mačka, ko povprašate sosede, ni od nikogar. 
+Živite v predmestju Maribora in v hišo vam zatava tuja mačka, ko povprašate sosede, ni od nikogar. <br/>
 Opis mačke vnesete v aplikacijo in čez dan ali dva vas pokliče lastnik in mu lahko poveste, če ste jo odpaljali v zavetišče ali pa ste jo obdržali doma.
 ### Centralizacija podatkov iz zavetišč
 Spletna stran zbira podatke iz spletnih strani, kasneje se bomo še povezali z zavetišči v okolici Maribora, zato da ne bi lastniki morali klicati vsako zavetišče posebej, če je bila najden njihov ljubljenček, bodo vse informacije na enem mestu.
